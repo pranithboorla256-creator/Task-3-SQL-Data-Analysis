@@ -128,4 +128,4 @@ The project helped develop practical knowledge of database management, relationa
 
 B.Tech – Computer Science and Information Technology
 
-**GitHub:** [pranithboorla256](https://github.com/pranithboorla256)
+**GitHub:** [pranithboorla256](https://github.com/pranithboorla256-creator/Task-3-SQL-Data-Analysis)
