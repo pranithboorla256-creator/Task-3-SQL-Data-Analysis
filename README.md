@@ -1,50 +1,75 @@
 # Task 3: SQL for Data Analysis
 
 ## Project Title
-**E-commerce Sales Analysis Using SQL**
+**E-Commerce Sales Analysis Using SQL**
 
 ## 1. Project Overview
 
-This project focuses on analyzing e-commerce data using SQL queries in MySQL Workbench. The objective is to retrieve, filter, manipulate, and analyze structured data to identify useful business insights.
+This project focuses on analyzing e-commerce data using SQL queries in MySQL Workbench.
 
-A sample e-commerce database was created containing customer, product, order, and order item information.
+The project uses the **Brazilian E-Commerce Public Dataset by Olist**, which contains real-world e-commerce records related to customers, orders, products, sellers, payments, and customer reviews.
 
-## 2. Objectives
+The objective is to retrieve, filter, manipulate, and analyze structured data using SQL and identify meaningful business insights.
 
+## 2. Dataset Information
+
+- **Dataset Name:** Brazilian E-Commerce Public Dataset by Olist
+- **Source:** [Kaggle – Olist Brazilian E-Commerce Dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
+- **Format:** CSV
+- **Database:** MySQL
+- **SQL Tool:** MySQL Workbench
+
+### Dataset Files
+
+The dataset folder contains the following CSV files:
+
+1. `olist_customers_dataset.csv`
+2. `olist_orders_dataset.csv`
+3. `olist_order_items_dataset.csv`
+4. `olist_products_dataset.csv`
+5. `olist_order_payments_dataset.csv`
+6. `olist_order_reviews_dataset.csv`
+7. `olist_sellers_dataset.csv`
+8. `olist_geolocation_dataset.csv`
+9. `product_category_name_translation.csv`
+
+## 3. Objectives
+
+- Import e-commerce CSV files into MySQL.
 - Retrieve data using SELECT statements.
 - Filter records using WHERE conditions.
 - Sort data using ORDER BY.
-- Analyze data using GROUP BY.
+- Analyze data using GROUP BY and HAVING.
 - Perform INNER JOIN, LEFT JOIN, and RIGHT JOIN operations.
 - Write subqueries for advanced analysis.
 - Use aggregate functions such as SUM, AVG, COUNT, MIN, and MAX.
 - Create views for business analysis.
 - Optimize queries using indexes and EXPLAIN.
 
-## 3. Tools and Technologies
-
-- **Database:** MySQL
-- **SQL Editor:** MySQL Workbench
-- **Language:** Structured Query Language (SQL)
-
 ## 4. Database Structure
 
-The project contains four tables:
+The project uses relational data from the following datasets:
 
-| Table Name | Description |
+| Table | Description |
 |---|---|
-| customers | Stores customer information |
-| products | Stores product details and prices |
-| orders | Stores customer order information |
-| order_items | Stores products and quantities associated with orders |
+| customers | Customer information |
+| orders | Customer order information |
+| order_items | Products and quantities in orders |
+| products | Product details and categories |
+| order_payments | Payment information |
+| order_reviews | Customer reviews and ratings |
+| sellers | Seller information |
+| geolocation | Geographic location information |
+| category_translation | Product category translations |
 
-## 5. SQL Concepts Implemented
+## 5. SQL Concepts
 
 ### Basic Queries
 - SELECT
 - WHERE
 - DISTINCT
 - ORDER BY
+- LIMIT
 
 ### Aggregate Functions
 - COUNT()
@@ -55,6 +80,7 @@ The project contains four tables:
 
 ### Data Analysis
 - GROUP BY
+- HAVING
 - INNER JOIN
 - LEFT JOIN
 - RIGHT JOIN
@@ -65,67 +91,100 @@ The project contains four tables:
 - CREATE INDEX
 - EXPLAIN
 
-## 6. Business Analysis Performed
+## 6. Business Analysis Areas
 
-The following business questions were analyzed:
+The project is designed to investigate the following business questions:
 
-1. Retrieve all customer and product records.
-2. Identify products costing more than ₹1,000.
-3. Find the highest-priced products.
-4. Calculate the total number of customers.
-5. Calculate the average product price.
-6. Identify category-wise product counts.
-7. Calculate revenue by product category.
-8. Retrieve customer order details using JOIN operations.
-9. Identify customers without orders.
-10. Find products priced above the average price.
-11. Identify top customers based on spending.
-12. Analyze sales using SQL views.
+1. How many customers are registered?
+2. What is the distribution of orders by status?
+3. Which product categories have the highest sales?
+4. What is the total order revenue?
+5. Which payment methods are most commonly used?
+6. Which products generate the highest sales?
+7. Which sellers have the highest order activity?
+8. What are the customer review score distributions?
+9. How do orders change over time?
+10. Which customers have placed multiple orders?
 
-## 7. Key Insights
+## 7. Project Insights
 
-- Calculated total revenue from completed orders.
-- Identified product categories based on revenue.
-- Analyzed customer purchasing activity.
-- Identified products priced above the average.
-- Examined order distribution by status.
+The analysis will identify useful business information, including:
 
-**Total completed-order revenue: ₹185,900** (based on the sample dataset).
+- Customer purchasing patterns.
+- Order status distribution.
+- Product category performance.
+- Revenue and payment trends.
+- Seller performance.
+- Customer satisfaction through reviews.
+- Order trends over time.
+
+*Final numerical findings will be added after executing the SQL analysis on the Olist dataset.*
 
 ## 8. Project Screenshots
 
-Screenshots of database creation, table creation, SQL queries, joins, subqueries, aggregate analysis, views, and indexes are available in the `screenshots` folder.
+Screenshots of the following activities will be included:
+
+- MySQL Workbench connection.
+- Database and table creation.
+- Dataset import.
+- Basic SQL queries.
+- Aggregate analysis.
+- JOIN operations.
+- Subqueries.
+- Views and indexes.
 
 ## 9. Project Folder Structure
 
 ```text
 Task-3-SQL-Data-Analysis/
 │
-├── task3_ecommerce_analysis_complete.sql
 ├── README.md
+├── task3_ecommerce_analysis_complete.sql
+│
+├── dataset/
+│   ├── olist_customers_dataset.csv
+│   ├── olist_orders_dataset.csv
+│   ├── olist_order_items_dataset.csv
+│   ├── olist_products_dataset.csv
+│   ├── olist_order_payments_dataset.csv
+│   ├── olist_order_reviews_dataset.csv
+│   ├── olist_sellers_dataset.csv
+│   ├── olist_geolocation_dataset.csv
+│   └── product_category_name_translation.csv
 │
 └── screenshots/
-    ├── 01_workbench_connection.webp
-    ├── 02_database_created.webp
-    ├── 03_tables_created.webp
-    ├── 04_sample_data_inserted.webp
-    ├── 05_basic_sql_queries.webp
-    ├── 06_aggregate_analysis.webp
-    ├── 07_join_operations.webp
-    ├── 08_subqueries.webp
-    └── 09_views_and_indexes.webp
 ```
 
-## 10. Conclusion
+## 10. Tools and Technologies
 
-This project provided practical experience in using SQL for data analysis. It demonstrates how to retrieve, filter, combine, and analyze structured data using different SQL operations.
+- MySQL
+- MySQL Workbench
+- Structured Query Language (SQL)
+- CSV Dataset
+- Visual Studio Code
+- Git and GitHub
 
-The project helped develop practical knowledge of database management, relational data analysis, aggregate functions, joins, subqueries, views, and query optimization.
+## 11. Learning Outcomes
 
-## 11. Author
+- Understand relational database structures.
+- Import and work with a real-world e-commerce dataset.
+- Write SQL queries for data retrieval and analysis.
+- Understand relationships between customers, orders, products, and sellers.
+- Apply joins, subqueries, and aggregate functions.
+- Generate useful business insights from structured data.
+
+## 12. Conclusion
+
+This project demonstrates the practical application of SQL for e-commerce data analysis. It provides experience in importing structured data, querying relational tables, performing analytical operations, and extracting business insights using MySQL.
+
+## 13. Author
 
 **Boorla Pranith**
 
 B.Tech – Computer Science and Information Technology
 
-**GitHub:** [pranithboorla256](https://github.com/pranithboorla256-creator/Task-3-SQL-Data-Analysis)
+**GitHub:** [pranithboorla256-creator](https://github.com/pranithboorla256-creator)
+
+---
+
+**Dataset Credit:** Brazilian E-Commerce Public Dataset by Olist, available on Kaggle.
